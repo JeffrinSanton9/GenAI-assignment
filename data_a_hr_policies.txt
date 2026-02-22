@@ -1,0 +1,88 @@
+HR POLICY MANUAL 2026 - REMOTE WORK POLICY
+
+DOCUMENT VERSION: 2.0
+EFFECTIVE DATE: January 1, 2026
+
+1. REMOTE WORK ELIGIBILITY
+All full-time employees after 6 months of employment are eligible for remote work arrangements. Contract and temporary employees require manager approval and HR sign-off.
+
+2. REMOTE WORK APPROVAL PROCESS
+- Submit Remote Work Request Form (RF-2026) to direct manager
+- Manager reviews and forwards to HR Department
+- HR reviews within 5 business days
+- Approval is documented in employee file
+
+3. WORK FROM HOME POLICY
+- Employees can work from home up to 3 days per week
+- Must maintain fixed schedule (e.g., Mon-Wed-Fri)
+- Schedule changes require 2 weeks notice
+- At least 2 days per week in office for collaboration
+
+4. HYBRID WORK POLICY
+- Remote work up to 4 days per week for approved roles
+- Roles requiring client-facing interaction may have restrictions
+- Sales, Customer Service, and HR teams: maximum 2 remote days per week
+- Engineering, Product, Design teams: up to 5 remote days per week
+
+5. EQUIPMENT AND SETUP
+- Company provides laptop and monitor
+- Employees responsible for reliable internet connection (minimum 50 Mbps)
+- Company reimburses home office equipment up to $500 annually
+- Security: VPN required for all company access
+
+6. COMMUNICATION REQUIREMENTS
+- Employees must be reachable during core hours (10 AM - 3 PM in local timezone)
+- Daily standup attendance mandatory
+- All meetings attended with camera on
+- Asynchronous communication preferred for documentation
+
+7. PERFORMANCE EVALUATION
+- Remote workers evaluated same as office employees
+- Output and deliverables are primary metrics
+- No discrimination based on work location
+- Annual reviews include discussion of remote work effectiveness
+
+8. TERMINATION OF REMOTE WORK
+- Manager can terminate arrangement with 30 days notice
+- Performance issues: immediate termination of remote work
+- Return to full office required during notice period
+- Company reserves right to terminate for policy violations
+
+9. TAX AND LEGAL
+- Multi-state work: HR must pre-approve for tax compliance
+- Remote work outside country: prior approval required
+- Liability and insurance coverage applies at approved locations
+
+10. EFFECTIVE DATE AND REVIEW
+- Policy effective January 1, 2026
+- Annual review in December 2025 for 2027 updates
+- Changes communicated with 30 days notice to employees
+
+---
+
+REMOTE WORK POLICY - ADDENDUM A (Added March 2026)
+
+EMERGENCY REMOTE WORK
+In case of office closure or emergency:
+- All employees authorized to work remotely
+- No approval needed
+- Core hours extended to 8 AM - 5 PM
+- Daily check-ins required
+
+SICK LEAVE AND REMOTE WORK
+- Sick days cannot be used for remote work eligibility
+- If ill but able to work, employees can request work from home
+- Manager approval required for each instance
+
+OVERTIME AND REMOTE WORK
+- Overtime hours can be worked remotely
+- Overtime compensation unchanged
+- Records must be logged in time-tracking system
+
+---
+
+COMPLIANCE NOTES
+Policy complies with:
+- EEOC guidelines on workplace accommodation
+- State labor laws (multi-state compliant)
+- Company liability insurance requirements

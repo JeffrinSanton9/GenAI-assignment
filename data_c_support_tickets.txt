@@ -1,0 +1,196 @@
+CUSTOMER SUPPORT TICKET DATABASE - 2026
+
+===== TICKET #1001 =====
+Date: 2026-01-15
+Customer: Sarah Johnson (SJ-2845)
+Subject: Cannot login to account - password reset not working
+Status: RESOLVED
+
+Problem Description:
+Customer reported unable to login. Says received password reset email but link expired or not working. Last login was 3 weeks ago.
+
+Resolution Applied:
+1. Verified customer identity with security questions
+2. Manually reset password in admin panel
+3. Sent new reset link via email
+4. Customer confirmed successful login
+5. Recommended customer set password reminder for future
+
+Time to Resolve: 8 minutes
+Customer Satisfaction: 5/5
+Agent: Mike Chen
+
+---
+
+===== TICKET #1002 =====
+Date: 2026-01-16
+Customer: Robert Martinez (RM-5621)
+Subject: Subscription not renewing automatically
+Status: RESOLVED
+
+Problem Description:
+Customer's annual subscription expired on Jan 15. Renewal should have been automatic but didn't process. Payment method on file is valid.
+
+Resolution Applied:
+1. Checked payment gateway logs - no error recorded
+2. Checked billing system - renewal job failed silently (bug identified)
+3. Manually processed renewal
+4. Refunded missed day charges ($2.50)
+5. Added extended subscription end date by 1 month as goodwill
+6. Reported bug to Engineering team for fix
+
+Time to Resolve: 22 minutes
+Customer Satisfaction: 4/5
+Agent: Jessica Wong
+
+Technical Notes: Bug filed as BUG-3421, assigned to billing team
+
+---
+
+===== TICKET #1003 =====
+Date: 2026-01-17
+Customer: Emily Rodriguez (ER-7234)
+Subject: App crashes when uploading large files
+Status: RESOLVED
+
+Problem Description:
+Customer reports app crashes when trying to upload files larger than 50MB. Previously worked fine. Started after latest app update (v3.2.1).
+
+Resolution Applied:
+1. Asked customer to clear app cache
+2. Requested app reinstall (remove and reinstall from app store)
+3. Had customer test with 75MB file - worked successfully
+4. Identified cause: cache corruption from update migration
+5. Provided steps to avoid issue: clear cache after major updates
+
+Time to Resolve: 35 minutes
+Customer Satisfaction: 4/5
+Agent: David Park
+
+Prevention Notes: Add automatic cache clearing to update process
+
+---
+
+===== TICKET #1004 =====
+Date: 2026-01-18
+Customer: Thomas Kim (TK-4456)
+Subject: Data export to CSV missing columns
+Status: RESOLVED
+
+Problem Description:
+Customer exported data to CSV but received file missing 3 columns (custom_field_1, custom_field_2, custom_field_3). These columns exist in the app.
+
+Resolution Applied:
+1. Verified custom fields are configured correctly
+2. User was using older export format
+3. Directed user to: Settings > Export > select "Full Data Export v2.1"
+4. Provided export again - all columns included
+5. Created FAQ article on export column selection
+
+Time to Resolve: 12 minutes
+Customer Satisfaction: 5/5
+Agent: Amanda Torres
+
+Knowledge Base: Updated KB article KB-2847 with export format options
+
+---
+
+===== TICKET #1005 =====
+Date: 2026-01-19
+Customer: Lisa Chang (LC-8901)
+Subject: Two-factor authentication not sending codes
+Status: RESOLVED
+
+Problem Description:
+Customer enabled 2FA but not receiving SMS codes. Tried multiple times, also tried email 2FA - same issue. Phone number verified correct.
+
+Resolution Applied:
+1. Checked SMS provider logs - all codes sent successfully
+2. Asked customer which phone carrier - using ATT
+3. Checked for carrier filtering - found ATT blocks API sender ID
+4. Advised customer to:
+   a. Whitelist +1-855-555-0147 on phone (if available)
+   b. Switch to email-based 2FA instead
+   c. Generate backup codes as fallback
+5. Customer switched to email 2FA - working
+
+Time to Resolve: 28 minutes
+Customer Satisfaction: 3/5 (frustrated by SMS limitation)
+Agent: James Wilson
+
+Follow-up: Engineering investigating alternative SMS provider with better carrier support
+
+---
+
+===== TICKET #1006 =====
+Date: 2026-01-20
+Customer: Marcus Brown (MB-3312)
+Subject: API integration returning 401 errors
+Status: RESOLVED
+
+Problem Description:
+Customer's application integrating with our API. Started getting 401 Unauthorized errors today. Was working yesterday. No code changes on their end.
+
+Resolution Applied:
+1. Asked customer for API key details (first 8 chars only)
+2. Matched to account - API key was auto-rotated yesterday (security feature)
+3. Directed customer to: Account > API Keys > Regenerate Key
+4. Provided new API key
+5. Customer tested - 401 errors resolved
+6. Sent documentation reminder about API key rotation emails
+
+Time to Resolve: 15 minutes
+Customer Satisfaction: 4/5
+Agent: Sofia Rodriguez
+
+Education: Sent customer link to "API Key Management" guide
+
+---
+
+===== TICKET #1007 =====
+Date: 2026-01-21
+Customer: David Green (DG-5567)
+Subject: Billing statement shows duplicate charges
+Status: RESOLVED
+
+Problem Description:
+Invoice for January shows 2 charges for subscription: once on Jan 1 ($99) and again on Jan 15 ($99). Customer only has one account.
+
+Resolution Applied:
+1. Verified customer has only one active account
+2. Found cause: customer renewed subscription on Jan 10 while existing subscription still active
+3. System processed both: existing (Jan 1) + new (Jan 15)
+4. Applied manual credit of $99 for erroneous charge
+5. Updated customer on billing cycle - renewal date now Feb 1
+6. Advised customer renewal not needed if already active
+
+Time to Resolve: 20 minutes
+Customer Satisfaction: 5/5
+Agent: Kevin Park
+
+Billing Note: Manual credit processed, reference #CC-8821
+
+---
+
+===== TICKET #1008 =====
+Date: 2026-01-22
+Customer: Nancy Zhang (NZ-6789)
+Subject: Search results returning blank
+Status: RESOLVED
+
+Problem Description:
+Search feature returning no results, even for content customer knows exists. Filters appear to be working but main search broken.
+
+Resolution Applied:
+1. Tested search function - worked in testing environment
+2. Checked customer account - 200+ data entries
+3. Found issue: customer's search index not rebuilt after recent update
+4. Triggered manual index rebuild for customer's account
+5. Search returned results after 5-minute index rebuild
+6. Informed customer of completion
+
+Time to Resolve: 18 minutes
+Customer Satisfaction: 5/5
+Agent: Michael Chen
+
+Backend Note: Escalated to Infrastructure - index rebuild process too manual

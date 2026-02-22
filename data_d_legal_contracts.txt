@@ -1,0 +1,182 @@
+MASTER SERVICE AGREEMENT - SOFTWARE LICENSING
+Version 2.0 | Effective January 1, 2026
+
+PARTIES:
+- Service Provider: TechSoft Solutions Inc.
+- Client: Enterprise Client LLC
+- Effective Date: January 1, 2026
+- Term: 3 Years (January 1, 2026 - December 31, 2028)
+
+===== ARTICLE 1: DEFINITIONS =====
+
+"Software" means the cloud-based analytics platform provided by Service Provider.
+"Confidential Information" means non-public information about either party's business.
+"Force Majeure Event" means events beyond reasonable control.
+"Termination for Cause" means breach of this agreement by either party.
+
+===== ARTICLE 2: SERVICE TERMS =====
+
+2.1 License Grant
+Service Provider grants Client a non-exclusive, non-transferable license to use the Software for Client's internal business operations.
+
+2.2 Service Level Agreement (SLA)
+- Uptime guarantee: 99.9% monthly availability
+- Maintenance windows: Sunday 2-6 AM EST maximum 4 hours/month
+- Support response times: Critical issues within 1 hour, Standard issues within 24 hours
+- If uptime falls below 99.9%, Client receives service credit of 5% monthly fee
+
+2.3 Data Storage and Security
+- All data encrypted at rest (AES-256) and in transit (TLS 1.2+)
+- Daily automated backups with 30-day retention
+- Data centers in US regions only (no international storage without written consent)
+- Annual security audits by third-party firm
+
+===== ARTICLE 3: PAYMENT TERMS =====
+
+3.1 Fees
+- Annual license fee: $120,000
+- Payment schedule: $10,000 monthly invoicing on 1st of each month
+- Due date: Net 30 (payment due by last day of month)
+- Late payment penalty: 1.5% monthly interest on overdue amounts
+
+3.2 Price Increases
+- Annual price increases capped at 5% per year
+- Increases effective upon renewal or with 90 days written notice
+- Client may terminate within 30 days of price increase notice
+
+===== ARTICLE 4: TERM AND TERMINATION =====
+
+4.1 Term
+Initial term of 3 years. Agreement automatically renews for additional 1-year periods unless either party provides 90 days written notice of non-renewal.
+
+4.2 Termination for Cause
+Either party may terminate immediately upon material breach if breaching party does not cure within 30 days of written notice.
+
+4.3 Termination for Convenience
+Client may terminate for convenience with 180 days written notice. Service Provider may terminate for convenience with 360 days written notice.
+
+4.4 FORCE MAJEURE CLAUSE - ARTICLE 4.5
+
+4.5 Force Majeure Events and Termination Rights
+
+A. Definition of Force Majeure
+"Force Majeure Event" means any event or circumstance beyond the reasonable control of either party that prevents or materially hinders performance of obligations, including but not limited to:
+- Natural disasters (earthquake, hurricane, tornado, flood, volcanic eruption)
+- Wars, invasions, hostilities, terrorist acts
+- Government actions or embargoes
+- Pandemics or epidemics declared by WHO or health authorities
+- Strikes or labor disputes not involving the defaulting party
+- Utility failures (electricity, internet infrastructure)
+- Cyber attacks on critical infrastructure (not due to party's negligence)
+
+B. Notice and Mitigation Requirements
+If a Force Majeure Event occurs:
+1. Affected party must notify other party within 24 hours
+2. Affected party must take all reasonable steps to resume performance
+3. Affected party must provide weekly status updates
+4. Non-affected party may request evidence of Force Majeure claim
+
+C. Duration and Remedies
+- If Force Majeure Event lasts less than 30 days: No termination rights, service credits apply
+- If Force Majeure Event lasts 30-60 days: Client may suspend payments without penalty
+- If Force Majeure Event exceeds 60 consecutive days: Either party may terminate with 15 days written notice
+
+D. Termination for Force Majeure
+If termination occurs due to Force Majeure:
+- Service Provider refunds prepaid fees for remaining contract period
+- Both parties relieved of further obligations
+- Client data returned within 30 days in mutually agreed format
+- No liability for either party regarding Force Majeure termination
+
+E. Special Provision: Pandemics
+In event of pandemic:
+- Service Provider may transition to essential personnel only, reducing service level
+- Client notified within 24 hours of staffing changes
+- SLA temporarily suspended during reduction period (Client notified)
+- If transition exceeds 90 days, Client may terminate with 30 days notice
+
+F. Force Majeure does NOT include:
+- Supplier/vendor failures (unless caused by Force Majeure)
+- Financial hardship
+- Increased costs
+- Inability to obtain parts/components
+- Contractor disputes
+- Negligence or failure to prepare
+
+===== ARTICLE 5: INTELLECTUAL PROPERTY =====
+
+5.1 Service Provider retains all ownership of Software and pre-existing materials.
+5.2 Client retains ownership of data provided to Service Provider.
+5.3 Client grants Service Provider right to use Client data solely for providing Services.
+
+===== ARTICLE 6: CONFIDENTIALITY =====
+
+6.1 Confidential Information defined as non-public business information.
+6.2 Each party must protect Confidential Information with reasonable security measures.
+6.3 Duration: 3 years after disclosure or termination.
+
+Exceptions (No Confidentiality):
+- Information publicly available
+- Information developed independently
+- Required legal disclosures (with 10 days prior notice if possible)
+- Information required by law/court order
+
+===== ARTICLE 7: LIABILITY AND INDEMNIFICATION =====
+
+7.1 Limitation of Liability
+Neither party liable for indirect, incidental, or consequential damages, even if advised of possibility.
+
+7.2 Liability Caps
+- Service Provider's total liability: capped at 12 months of fees paid ($120,000)
+- Client's total liability: capped at 12 months of fees paid ($120,000)
+
+7.3 Indemnification
+Service Provider indemnifies Client against claims that Software infringes third-party intellectual property rights.
+
+===== ARTICLE 8: DISPUTE RESOLUTION =====
+
+8.1 Governing Law: State of California
+
+8.2 Dispute Process:
+1. Escalate to executive representatives
+2. Mediation (60 days)
+3. Arbitration binding for claims under $100,000
+4. Litigation for claims exceeding $100,000
+
+===== ARTICLE 9: GENERAL PROVISIONS =====
+
+9.1 Entire Agreement: Supersedes all previous agreements.
+9.2 Amendments: Must be written and signed by both parties.
+9.3 Severability: Invalid provisions severed without affecting others.
+9.4 Waiver: No waiver of rights except in writing.
+
+===== SCHEDULES =====
+
+SCHEDULE A - Service Specifications
+- Users: up to 500
+- Data storage: 1 TB included
+- API calls: 10 million per month
+- Custom integrations: up to 3 supported
+
+SCHEDULE B - Support Terms
+- Business hours support: 8 AM - 6 PM EST Monday-Friday
+- Premium support option: 24/7 (additional $24,000 annually)
+- Designated account manager provided
+
+---
+
+SIGNATURE PAGE
+
+IN WITNESS WHEREOF, the parties execute this Agreement:
+
+TechSoft Solutions Inc.
+By: ________________________
+Name: Sarah Johnson
+Title: VP Sales
+Date: January 1, 2026
+
+Enterprise Client LLC
+By: ________________________
+Name: Michael Chen
+Title: Chief Operating Officer
+Date: January 1, 2026
